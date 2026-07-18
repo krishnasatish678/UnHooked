@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: unhooked
+    runtime: node
+    plan: free
+    buildCommand: npm test
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
